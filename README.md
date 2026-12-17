@@ -102,6 +102,12 @@ Click the clock. Today, the whole month, and your Windows notifications one clic
 </tr>
 </table>
 
+**Music desktop.** Click the album cover in the music pill and a screen of your choice turns into a listening room: the album art fills it, a big clock, what you've been playing, synced lyrics when the song has them, and the player controls. It rises in like a wave.
+
+<p align="center">
+  <img src="images/scene.gif" width="420" alt="The music desktop rising over the wallpaper like a wave">
+</p>
+
 **Second screen.** Put a small dock there, just a clock (it shows your Discord call too), or nothing. Hover the clock and it fades so you can click what's under it.
 
 <p align="center">
