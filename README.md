@@ -17,7 +17,7 @@
   <a href="https://github.com/s1ad7/liquis/issues">Report a bug</a>
 </p>
 
-<!-- VIDEO: drag Liquis_github.mp4 onto the empty line below this one -->
+https://github.com/user-attachments/assets/aa8334ca-1cd0-4436-b6f5-46d06438b2f3
 
 <br>
 
