@@ -17,7 +17,7 @@
   <a href="https://github.com/s1ad7/liquis/issues">Report a bug</a>
 </p>
 
-https://github.com/user-attachments/assets/aa8334ca-1cd0-4436-b6f5-46d06438b2f3
+https://github.com/user-attachments/assets/8f23a5e8-0a35-4971-8e69-fbd670861427
 
 <br>
 
