@@ -139,6 +139,14 @@ Also in there: window previews when you hover an app, hold-and-drag to reorder, 
 
 **Updates are automatic.** Liquis checks when it starts and every few hours, downloads the small difference, and puts it in place quietly.
 
+**Turn it off, turn it on.** Want your normal taskbar back for a while? Any of these does it:
+
+- right-click the dock and pick **Turn off Liquis**
+- Studio › Home › **Turn off**
+- press **Ctrl + Alt + L** (works even if the dock is hidden)
+
+To turn it back on, open **Liquis** from the Start menu. Opening it while it's already running brings up Studio instead.
+
 **Uninstall** from Windows Settings › Apps › Installed apps › Liquis. Your normal taskbar comes back.
 
 ## Good to know
@@ -146,6 +154,7 @@ Also in there: window previews when you hover an app, hold-and-drag to reorder, 
 - Windows 11, 64-bit. Windows 10 is untested.
 - Settings live in `%APPDATA%\Liquis`.
 - If Liquis ever crashes, a tiny guard (2 MB) brings your taskbar back and restarts the dock.
+- **Usage count.** Once a day Liquis downloads a 1-byte file from this repo's releases, so the download counter shows roughly how many people use it. Nothing about you or your PC is sent, and it only talks to GitHub, same as for updates. Switch it off in Studio › Windows › Count me as a user.
 - It's a beta. If something looks off, [open an issue](https://github.com/s1ad7/liquis/issues) with a screenshot.
 
 ## Credits
