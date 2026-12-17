@@ -1,0 +1,16 @@
+Liquis
+Copyright (c) 2026 s1ad7 (https://github.com/s1ad7). All rights reserved.
+
+Liquis is free to download and use on your own computers.
+
+You may not, without written permission from s1ad7:
+  - sell, rent or charge for Liquis, or include it in anything you sell;
+  - share modified copies, or re-upload Liquis under another name;
+  - decompile, reverse engineer or copy its code or design, except where the law allows it;
+  - remove or change this notice or the credits inside the app.
+
+To share Liquis with someone, send them the official download page:
+https://github.com/s1ad7/liquis/releases
+
+Liquis is a free beta, provided "as is", without any warranty. s1ad7 is not liable for any
+damage or loss coming from its use, to the extent the law allows.
