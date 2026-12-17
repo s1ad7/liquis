@@ -17,9 +17,7 @@
   <a href="https://github.com/s1ad7/liquis/issues">Report a bug</a>
 </p>
 
-<p align="center">
-  <img src="images/magnify.gif" alt="Moving the mouse across the Liquis dock: icons swell under the cursor and the glass bulges with them">
-</p>
+<!-- VIDEO: drag Liquis_github.mp4 onto the empty line below this one -->
 
 <br>
 
@@ -62,6 +60,12 @@ Pick how it looks in Studio: dark, light or clear glass, how much it bends, how 
 <br>
 
 ## What's inside
+
+**The dock.** Your pinned and open apps. Icons swell under the cursor and the glass bulges with them.
+
+<p align="center">
+  <img src="images/magnify.gif" alt="Moving the mouse across the Liquis dock: icons swell under the cursor and the glass bulges with them">
+</p>
 
 <table>
 <tr>
