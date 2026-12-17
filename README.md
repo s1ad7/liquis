@@ -28,7 +28,7 @@
 That's the first thing people ask about a pretty dock, so here are the real numbers.
 
 <p align="center">
-  <img src="images/performance.png" alt="0.4% CPU while you work or game, 135 MB of memory after start, 0 frames drawn while hidden, 4 MB app">
+  <img src="images/performance.png" alt="0.4% CPU while you work or game, 135 MB of memory at start, 0 frames drawn while hidden, 4 MB app">
 </p>
 
 How it stays light:
@@ -37,7 +37,7 @@ How it stays light:
 - **Hidden means asleep.** When a game or any window covers the dock, it stops drawing completely. It wakes up when you come back to the desktop.
 - **It reacts instead of polling.** Liquis waits for Windows to tell it something changed (a window opened, the song changed, Wi-Fi dropped). The few checks it does run are seconds apart, not milliseconds.
 - **Animations are capped at about 100 fps**, even on a 200 Hz screen. You can't tell the difference, your CPU can.
-- **Memory is honest.** Around 135 MB right after start, of which roughly a third is the graphics driver that any GPU-drawn window carries. Icons for the apps menu are freed a minute after you close it.
+- **Memory is honest.** About 135 MB right after start (roughly a third is the graphics driver any GPU-drawn window carries), about 165 MB once you've opened the panels, and it stays there. We tested it: opening panels over and over doesn't make it climb. Apps menu icons are freed a minute after you close it.
 
 Written in Rust, straight on top of Windows (Direct3D, DirectComposition, Direct2D). No browser engine inside, no Electron.
 
